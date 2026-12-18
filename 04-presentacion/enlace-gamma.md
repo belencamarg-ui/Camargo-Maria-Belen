@@ -1,6 +1,6 @@
 # Presentación en Gamma
 
-- **Enlace público de Gamma:**
+- **Enlace público de Gamma:** https://gamma.app/docs/Juku-st7wu6rbq04z0by
 
 ## Estructura obligatoria (5 láminas)
 1. Portada (tema, nombre, carrera)
